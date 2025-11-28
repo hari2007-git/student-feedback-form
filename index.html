@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Feedback Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Student Feedback Form</h2>
+
+        <form id="feedbackForm">
+
+            <label>Student Name:</label>
+            <input type="text" id="name" required>
+
+            <label>Register Number:</label>
+            <input type="text" id="regno" required>
+
+            <label>Course:</label>
+            <select id="course" required>
+                <option value="">Select Course</option>
+                <option>BCA</option>
+                <option>B.Sc Computer Science</option>
+                <option>B.Com</option>
+                <option>BA English</option>
+            </select>
+
+            <label>Rate the teaching quality:</label>
+            <select id="rating" required>
+                <option value="">Choose Rating</option>
+                <option>Excellent</option>
+                <option>Good</option>
+                <option>Average</option>
+                <option>Poor</option>
+            </select>
+
+            <label>Your Feedback:</label>
+            <textarea id="feedback" rows="4" required></textarea>
+
+            <button type="submit">Submit Feedback</button>
+            <p id="msg"></p>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
